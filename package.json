@@ -1,0 +1,8 @@
+{
+  "name": "my-extension",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'Build complete'",
+    "zip": "cd . && zip -r extension.zip * -x '*.git*' '*.yml' 'node_modules/*'"
+  }
+}
